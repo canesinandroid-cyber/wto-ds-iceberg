@@ -81,4 +81,4 @@ The code and its documentation are released under the MIT license (`LICENSE`). T
 
 ## Use of generative AI
 
-The code was written with generative artificial intelligence (Claude, Anthropic) under the supervision of the first author, who reviewed it and takes responsibility for it.
+The code was written with support of generative artificial intelligence (Claude, Anthropic) under the supervision of the first author, who reviewed it and takes responsibility for it.
