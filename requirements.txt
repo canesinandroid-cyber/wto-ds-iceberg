@@ -1,0 +1,6 @@
+pandas
+numpy
+openpyxl
+py7zr
+pycountry
+matplotlib

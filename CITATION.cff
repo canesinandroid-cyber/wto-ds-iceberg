@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it with the metadata below."
+type: software
+title: "WTO dispute settlement participation, 1995–2026: code to build the data and estimate the iceberg model"
+version: 1.0.0
+doi: 10.5281/zenodo.25129872
+license: MIT
+authors:
+  - family-names: Canesin
+    given-names: Carlos Henrique
+    affiliation: "Universidade Católica de Brasília (UCB), Stricto Sensu Graduate Program in Governance, Technology and Innovation (MGTI)"
+    orcid: "https://orcid.org/0000-0001-6956-7548"
+  - family-names: Ernesto
+    given-names: Felype Ferreira
+    affiliation: "Universidade Católica de Brasília (UCB), Stricto Sensu Graduate Program in Governance, Technology and Innovation (MGTI)"
+    orcid: "https://orcid.org/0009-0006-3780-5621"
+abstract: >-
+  Scripts that download the public sources (WTO dispute records and member list,
+  World Development Indicators, Worldwide Governance Indicators, World Bank
+  historical income classification, OECD DAC1, Freedom House and UNCTADstat),
+  build an annual panel of all 149 WTO members from 1995 to 2019 and a file of
+  every request for consultations from DS1 to DS646 (1995–2026), estimate the
+  negative binomial, multilevel, zero-inflated and hurdle count models of the
+  iceberg approach to developing-country participation in WTO dispute
+  settlement, describe requests and appeals after the paralysis of the
+  Appellate Body in 2019, and draw the figures and spreadsheets of the results.
+keywords:
+  - World Trade Organization
+  - dispute settlement
+  - Appellate Body
+  - developing countries
+  - income groups
+  - count models
+  - replication
